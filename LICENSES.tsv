@@ -1,0 +1,274 @@
+package	category	revision	version	license	ctan_path	repository	homepage	shortdesc
+adjustbox	Package	78101	1.3c	lppl1.3	/macros/latex/contrib/adjustbox	https://github.com/MartinScharrer/adjustbox.git	https://github.com/MartinScharrer/adjustbox	Graphics package-alike macros for "general" boxes
+amsfonts	Package	77682	3.04	ofl	/fonts/amsfonts		http://www.ams.org/arc/resources/amsfonts-about.html	TeX fonts from the American Mathematical Society
+amsmath	Package	79234		lppl1.3c	/macros/latex/required/amsmath		http://www.ams.org/tex/amslatex.html	AMS mathematical facilities for LaTeX
+arphic	Package	15878		other-free	/fonts/arphic			Arphic (Chinese) font packages
+atbegshi	Package	79461	1.19	lppl1.3	/macros/latex/contrib/atbegshi	https://github.com/LaTeX-Package-Repositories/atbegshi		Execute stuff at \shipout time
+atveryend	Package	79461	1.12	lppl1.3c	/macros/latex/contrib/atveryend	https://github.com/LaTeX-Package-Repositories/atveryend		Hooks at the very end of a document
+auxhook	Package	79461	1.6	lppl1.3	/macros/latex/contrib/auxhook	https://github.com/LaTeX-Package-Repositories/auxhook		Hooks for auxiliary files
+babel	Package	80642	26.14	lppl1.3	/macros/latex/required/babel/base	https://github.com/latex3/babel	https://latex3.github.io/babel/	Multilingual support for LaTeX, LuaLaTeX, XeLaTeX, and Plain TeX
+babel-albanian	Package	77682	1.0d	lppl1.3	/macros/latex/contrib/babel-contrib/albanian			Support for Albanian within babel
+babel-azerbaijani	Package	79618	1.0a	lppl1.3	/macros/latex/contrib/babel-contrib/azerbaijani			Support for Azerbaijani within babel
+babel-basque	Package	77682	1.0f	lppl1.3	/macros/latex/contrib/babel-contrib/basque			Babel contributed support for Basque
+babel-belarusian	Package	49022	1.5	lppl1.3c	/macros/latex/contrib/babel-contrib/belarusian	https://github.com/andrewshadura/babel-belarusian		Babel support for Belarusian
+babel-bosnian	Package	77682	1.1	lppl1.3	/macros/latex/contrib/babel-contrib/bosnian			Babel contrib support for Bosnian
+babel-breton	Package	79363	2.0.1	lppl1.3c	/macros/latex/contrib/babel-contrib/babel-breton			Babel contributed support for Breton
+babel-bulgarian	Package	31902	1.2g	lppl1.3	/macros/latex/contrib/babel-contrib/bulgarian			Babel contributed support for Bulgarian
+babel-catalan	Package	30259	2.2p	lppl1.3	/macros/latex/contrib/babel-contrib/catalan			Babel contributed support for Catalan
+babel-croatian	Package	77682	1.3l	lppl1.3	/macros/latex/contrib/babel-contrib/croatian			Babel contributed support for Croatian
+babel-czech	Package	30261	3.1a	lppl1.3	/macros/latex/contrib/babel-contrib/czech			Babel support for Czech
+babel-danish	Package	77682	1.3s	lppl1.3	/macros/latex/contrib/babel-contrib/danish			Babel contributed support for Danish
+babel-dutch	Package	77682	3.8l	lppl1.3	/macros/latex/contrib/babel-contrib/dutch			Babel contributed support for Dutch
+babel-english	Package	77682	3.3r	lppl1.3	/macros/latex/contrib/babel-contrib/english			Babel support for English
+babel-esperanto	Package	77682	1.5a	lppl1.3	/macros/latex/contrib/babel-contrib/esperanto			Babel support for Esperanto
+babel-estonian	Package	38064	1.1a	lppl1.3	/macros/latex/contrib/babel-contrib/estonian			Babel support for Estonian
+babel-finnish	Package	77682	1.3s	lppl1.3	/macros/latex/contrib/babel-contrib/finnish			Babel support for Finnish
+babel-french	Package	79302		lppl1.3c	/macros/latex/contrib/babel-contrib/french			Babel contributed support for French
+babel-friulan	Package	77682	1.3	lppl1.3	/macros/latex/contrib/babel-contrib/friulan			Babel/Polyglossia support for Friulan(Furlan)
+babel-galician	Package	30270	4.3c	lppl1.3	/macros/latex/contrib/babel-contrib/galician			Babel/Polyglossia support for Galician
+babel-georgian	Package	79618	2.2	lppl1.3	/macros/latex/contrib/babel-contrib/georgian		https://tex.tsu.ge	Babel support for Georgian
+babel-german	Package	78737	3.3	lppl1.3	/macros/latex/contrib/babel-contrib/german	https://codeberg.org/jspitz/babel-german		Babel support for documents written in German
+babel-greek	Package	78101	1.15	lppl1.3	/macros/latex/contrib/babel-contrib/greek	https://codeberg.org/milde/greek-tex		Babel support for the Greek language and script
+babel-hebrew	Package	77914	2.5	lppl1.3	/macros/latex/contrib/babel-contrib/hebrew	https://codeberg.org/Udi-Fogiel/babel-hebrew		Babel support for Hebrew
+babel-hungarian	Package	80546	1.6e	lppl1.3	/macros/latex/contrib/babel-contrib/hungarian	https://github.com/tibortomacs/babel-hungarian	https://www.math.bme.hu/latex/	Babel support for Hungarian
+babel-icelandic	Package	51551	1.3	lppl1.3	/macros/latex/contrib/babel-contrib/icelandic			Babel support for Icelandic
+babel-indonesian	Package	77682	1.0n	lppl1.3	/macros/latex/contrib/babel-contrib/indonesian			Support for Indonesian within babel
+babel-interlingua	Package	77682	1.6	lppl1.3	/macros/latex/contrib/babel-contrib/interlingua			Babel support for Interlingua
+babel-irish	Package	77682	1.0h	lppl1.3	/macros/latex/contrib/babel-contrib/irish			Babel support for Irish
+babel-italian	Package	77371	1.5.02	lppl1.3c	/macros/latex/contrib/babel-contrib/italian			Babel support for Italian text
+babel-japanese	Package	57733		lppl1.3	/macros/latex/contrib/babel-contrib/japanese	https://github.com/texjporg/babel-japanese		Babel support for Japanese
+babel-kazakh	Package	78969	1.0	lppl	/macros/latex/required/babel/contrib/babel-kazakh			Kazakh language support for pdf/Xe/LuaLaTeX with babel and polyglossia
+babel-kurmanji	Package	30279	1.1	lppl1.3	/macros/latex/contrib/babel-contrib/kurmanji			Babel support for Kurmanji
+babel-latin	Package	76176	4.3	lppl1.3	/macros/latex/contrib/babel-contrib/latin	https://github.com/wehro/babel-latin		Babel support for Latin
+babel-latvian	Package	71108	2.0c	lppl1.3	/macros/latex/contrib/babel-contrib/latvian			Babel support for Latvian
+babel-lithuanian	Package	66513	1.0	lppl1.3	/macros/latex/required/babel/contrib/lithuanian			Babel support for documents written in Lithuanian
+babel-macedonian	Package	39587		lppl1.3	/macros/latex/contrib/babel-contrib/macedonian			Babel module to support Macedonian Cyrillic
+babel-malagasy	Package	80139	0.1.0	lppl1.3c	/macros/latex/contrib/babel-contrib/babel-malagasy			Malagasy captions for the babel language system
+babel-malay	Package	77682	1.0m	lppl1.3	/macros/latex/contrib/babel-contrib/malay			Support for Malay within babel
+babel-norsk	Package	77682	2.0k	lppl1.3	/macros/latex/contrib/babel-contrib/norsk			Babel support for Norwegian
+babel-occitan	Package	39608	0.2	lppl1.3	/macros/latex/contrib/babel-contrib/occitan			Babel support for Occitan
+babel-piedmontese	Package	30282	1.0	lppl1.3	/macros/latex/contrib/babel-contrib/piedmontese			Babel support for Piedmontese
+babel-polish	Package	77682	1.3	lppl1.3	/macros/latex/contrib/babel-contrib/polish			Babel support for Polish
+babel-portuges	Package	77682	1.2u	lppl1.3	/macros/latex/contrib/babel-contrib/portuges			Babel support for Portuges
+babel-romanian	Package	77682	1.2m	lppl1.3	/macros/latex/contrib/babel-contrib/romanian			Babel support for Romanian
+babel-romansh	Package	77682		lppl1.3	/macros/latex/contrib/babel-contrib/romansh			Babel/Polyglossia support for the Romansh language
+babel-russian	Package	57376	1.3m	lppl1.3c	/macros/latex/contrib/babel-contrib/russian		https://github.com/kia999/babel-russian	Russian language module for Babel
+babel-samin	Package	77682	1.0d	lppl1.3	/macros/latex/contrib/babel-contrib/samin			Babel support for Samin
+babel-scottish	Package	77682	1.0h	lppl1.3	/macros/latex/contrib/babel-contrib/scottish			Babel support for Scottish Gaelic
+babel-serbian	Package	64571	2.2a	lppl1.3	/macros/latex/contrib/babel-contrib/serbian			Babel/Polyglossia support for Serbian
+babel-serbianc	Package	64588	3.2a	lppl1.3	/macros/latex/contrib/babel-contrib/serbianc			Babel module to support Serbian Cyrillic
+babel-slovak	Package	30292	3.1a	lppl1.3	/macros/latex/contrib/babel-contrib/slovak			Babel support for typesetting Slovak
+babel-slovenian	Package	77682	1.2p	lppl1.3	/macros/latex/contrib/babel-contrib/slovenian			Babel support for typesetting Slovenian
+babel-sorbian	Package	77682	1.0j	lppl1.3	/macros/latex/contrib/babel-contrib/sorbian			Babel support for Upper and Lower Sorbian
+babel-spanish	Package	79461	5.0q	lppl1.3	/macros/latex/contrib/babel-contrib/spanish			Babel support for Spanish
+babel-swedish	Package	77682	2.3e	lppl1.3	/macros/latex/contrib/babel-contrib/swedish			Babel support for typesetting Swedish
+babel-thai	Package	30564	1.0.0	lppl1.3	/macros/latex/contrib/babel-contrib/thai			Support for Thai within babel
+babel-turkish	Package	51560	1.4	lppl1.3	/macros/latex/contrib/babel-contrib/turkish			Babel support for Turkish documents
+babel-ukrainian	Package	79184	1.5a	lppl1.3c	/macros/latex/contrib/babel-contrib/ukrainian			Babel support for Ukrainian
+babel-vietnamese	Package	39246	1.4	lppl1.3	/macros/latex/contrib/babel-contrib/vietnamese			Babel support for typesetting Vietnamese
+babel-welsh	Package	77682	1.1c	lppl1.3	/macros/latex/contrib/babel-contrib/welsh			Babel support for Welsh
+bibtex	Package	77830	0.99e	knuth	/biblio/bibtex/base	https://tug.org/svn/texlive/trunk/Build/source/texk/web2c/	https://tug.org/bibtex	Process bibliographies (bib files) for LaTeX or other formats
+bibtex.x86_64-linux	Package	77900						x86_64-linux files of bibtex
+bigintcalc	Package	79461	1.5	lppl1.3	/macros/latex/contrib/bigintcalc	https://github.com/LaTeX-Package-Repositories/bigintcalc		Integer calculations on very large numbers
+bitset	Package	79461	1.3	lppl1.3	/macros/latex/contrib/bitset	https://github.com/LaTeX-Package-Repositories/bitset		Handle bit-vector datatype
+bookmark	Package	79461	1.32	lppl1.3c	/macros/latex/contrib/bookmark	https://github.com/LaTeX-Package-Repositories/bookmark		A new bookmark (outline) organization for hyperref
+carlisle	Package	79618		lppl1	/macros/latex/contrib/carlisle	https://github.com/davidcarlisle/dpctex		David Carlisle's small packages
+cjk	Package	60865	4.8.5	gpl2	/language/chinese/CJK			CJK language support
+cm	Package	57963		knuth	/fonts/cm			Computer Modern fonts
+cns	Package	45677	4.2.0	pd	/fonts/CJK			Chinese/Japanese/Korean bitmap fonts
+collectbox	Package	77682	0.4c	lppl1.3	/macros/latex/contrib/collectbox	https://github.com/MartinScharrer/collectbox.git	https://github.com/MartinScharrer/collectbox	Collect and process macro arguments as boxes
+collection-basic	Collection	72890						Essential programs and files
+colorprofiles	Package	49086	20181105	other-free	/support/colorprofiles			Collection of free ICC profiles
+crop	Package	79618	1.10.2	lppl1.1	/macros/latex/contrib/crop	https://github.com/rrthomas/crop		Support for cropmarks
+ctablestack	Package	78101	1.0	lppl1.3	/macros/luatex/generic/ctablestack			Catcode table stable support
+dblfloatfix	Package	77682	1.0a	lppl1.3	/macros/latex/contrib/dblfloatfix			Fixes for twocolumn floats
+dehyph	Package	48599		lppl1	/language/hyphenation/dehyph			German hyphenation patterns for traditional orthography
+dvipdfmx	TLCore	78409		gpl		https://tug.org/svn/texlive/trunk/Build/source/texk/dvipdfm-x/	https://tug.org/dvipdfmx/	An extended version of dvipdfm
+dvipdfmx.x86_64-linux	TLCore	78409						x86_64-linux files of dvipdfmx
+dvips	TLCore	77830		other-free		https://tug.org/svn/texlive/trunk/Build/source/texk/dvipsk/	https://tug.org/dvips	A DVI to PostScript driver
+dvips.x86_64-linux	TLCore	77900						x86_64-linux files of dvips
+ec	Package	25033	1.0	other-free	/fonts/ec			Computer modern fonts in T1 and TS1 encodings
+enctex	Package	34957		gpl	/systems/enctex			A TeX extension that translates input on its way into TeX
+endnotes	Package	79461		lppl1.2	/macros/latex/contrib/endnotes	https://github.com/LaTeX-Package-Repositories/endnotes		Place footnotes at the end
+epstopdf	Package	71782	2.36	other-free	/support/epstopdf		https://tug.org/epstopdf/	Convert EPS to PDF using Ghostscript
+epstopdf-pkg	Package	79461	2.11	lppl1.3	/macros/latex/contrib/epstopdf-pkg	https://github.com/LaTeX-Package-Repositories/epstopdf		Call epstopdf "on the fly"
+epstopdf.x86_64-linux	Package	18365						x86_64-linux files of epstopdf
+etex	Package	77830		knuth		https://tug.org/svn/texlive/trunk/Build/source/texk/web2c/etexdir		An extended version of TeX, from the NTS project
+etex-pkg	Package	77682	2.7	lppl1.3	/macros/latex/contrib/etex-pkg	https://github.com/davidcarlisle/dpctex/tree/master/etex-pkg		E-TeX support package
+etexcmds	Package	79461	1.7	lppl1.3	/macros/latex/contrib/etexcmds	https://github.com/LaTeX-Package-Repositories/etexcmds		Avoid name clashes with e-TeX commands
+etoolbox	Package	77682	2.5m	lppl1.3c	/macros/latex/contrib/etoolbox	https://github.com/josephwright/etoolbox/		e-TeX tools for LaTeX
+euenc	Package	19795	0.1h	lppl1.3	/macros/latex/contrib/euenc			Unicode font encoding definitions for XeTeX
+extractbb	Package	77855	1.1.0	other-free cc-by-sa-4	/support/extractbb	https://github.com/gucci-on-fleek/extractbb/		A reimplementation of extractbb, written in Lua
+extractbb.x86_64-linux	Package	73777						x86_64-linux files of extractbb
+filecontents	Package	77682	1.5a	lppl1.3c	/macros/latex/contrib/filecontents			Create an external file from within a LaTeX document
+filehook	Package	77682	0.8b	lppl1.3c	/macros/latex/contrib/filehook	https://github.com/MartinScharrer/filehook.git	https://github.com/MartinScharrer/filehook	Hooks for input files
+firstaid	Package	79234		lppl1.3c	/macros/latex/required/firstaid		https://www.latex-project.org	First aid for external LaTeX files and packages that need updating
+fonts-tlwg	Package	79529	0.7.4	gpl2+ lppl1.3 other-free	/fonts/thai/fonts-tlwg	https://github.com/tlwg/fonts-tlwg	https://linux.thai.net/projects/fonts-tlwg	Thai fonts for LaTeX from TLWG
+fontspec	Package	79934	2.9h	lppl1.3c	/macros/unicodetex/latex/fontspec	https://github.com/latex3/fontspec/		Advanced font selection in XeLaTeX and LuaLaTeX
+garuda-c90	Package	60832						TeX support (from CJK) for the garuda font
+gettitlestring	Package	79461	1.6	lppl1.3	/macros/latex/contrib/gettitlestring	https://github.com/LaTeX-Package-Repositories/gettitlestring		Clean up title references
+glyphlist	Package	54074						Adobe Glyph List and TeX extensions
+graphics	Package	79234		lppl1.3c	/macros/latex/required/graphics		https://www.latex-project.org/	The LaTeX standard graphics bundle
+graphics-cfg	Package	41448		pd	/macros/latex/contrib/graphics-cfg	https://github.com/latex3/graphics-cfg		Sample configuration files for LaTeX color and graphics
+graphics-def	Package	76719		lppl1.3c	/macros/latex/contrib/graphics-def	https://github.com/latex3/graphics-def	https://www.latex-project.org/	Colour and graphics option files
+greek-fontenc	Package	77682	2.6	lppl1.3 bsd2	/language/greek/greek-fontenc	https://codeberg.org/milde/greek-tex		LICR macros and encoding definition files for Greek
+grfext	Package	79461	1.3	lppl1.3	/macros/latex/contrib/grfext	https://github.com/LaTeX-Package-Repositories/grfext		Manipulate the graphics package's list of extensions
+grffile	Package	79461	2.1	lppl1.3c	/macros/latex/contrib/grffile	https://github.com/LaTeX-Package-Repositories/grffile		Extended file name support for graphics (legacy package)
+hycolor	Package	79461	1.10	lppl1.3	/macros/latex/contrib/hycolor	https://github.com/LaTeX-Package-Repositories/hycolor		Implements colour for packages hyperref and bookmark
+hyperref	Package	80576	7.01s	lppl1.3	/macros/latex/contrib/hyperref		https://github.com/latex3/hyperref	Extensive support for hypertext in LaTeX
+hyph-utf8	Package	79618		mit	/language/hyph-utf8	https://github.com/hyphenation/tex-hyphen	https://www.hyphenation.org	Hyphenation patterns expressed in UTF-8
+hyphen-afrikaans	TLCore	78069						Afrikaans hyphenation patterns.
+hyphen-albanian	TLCore	78069						Albanian hyphenation patterns.
+hyphen-ancientgreek	TLCore	78069						Ancient Greek hyphenation patterns.
+hyphen-arabic	TLCore	74115						(No) Arabic hyphenation patterns.
+hyphen-armenian	TLCore	78069						Armenian hyphenation patterns.
+hyphen-base	TLCore	78076						core hyphenation support files
+hyphen-basque	TLCore	78069		other-free	/language/basque			Basque hyphenation patterns.
+hyphen-belarusian	TLCore	78069						Belarusian hyphenation patterns.
+hyphen-bulgarian	TLCore	78069						Bulgarian hyphenation patterns.
+hyphen-catalan	TLCore	78069						Catalan hyphenation patterns.
+hyphen-chinese	TLCore	78069						Chinese pinyin hyphenation patterns.
+hyphen-churchslavonic	TLCore	78069						Church Slavonic hyphenation patterns.
+hyphen-coptic	TLCore	78069						Coptic hyphenation patterns.
+hyphen-croatian	TLCore	78069		lppl1.3	/language/hyphenation/hrhyph.tex			Croatian hyphenation patterns.
+hyphen-czech	TLCore	78069						Czech hyphenation patterns.
+hyphen-danish	TLCore	79618		lppl1.3	/language/hyphenation/dkhyphen			Danish hyphenation patterns.
+hyphen-dutch	TLCore	79618	1.1	lppl1	/language/hyphenation/nehyph.tex			Dutch hyphenation patterns.
+hyphen-english	TLCore	78069						English hyphenation patterns.
+hyphen-esperanto	TLCore	78069						Esperanto hyphenation patterns.
+hyphen-estonian	TLCore	78069						Estonian hyphenation patterns.
+hyphen-ethiopic	TLCore	78069						Hyphenation patterns for Ethiopic scripts.
+hyphen-farsi	TLCore	74115						(No) Persian hyphenation patterns.
+hyphen-finnish	TLCore	78069		pd	/language/hyphenation/fihyph			Finnish hyphenation patterns.
+hyphen-french	TLCore	78069						French hyphenation patterns.
+hyphen-friulan	TLCore	78069						Friulan hyphenation patterns.
+hyphen-galician	TLCore	78069						Galician hyphenation patterns.
+hyphen-georgian	TLCore	78069						Georgian hyphenation patterns.
+hyphen-german	TLCore	78069						German hyphenation patterns.
+hyphen-greek	TLCore	78069	5	other-free	/language/hyphenation/elhyphen			Modern Greek hyphenation patterns.
+hyphen-hebrew	TLCore	74032						Hebrew hyphenation patterns.
+hyphen-hungarian	TLCore	78069		gpl	/language/hungarian/hyphenation			Hungarian hyphenation patterns.
+hyphen-icelandic	TLCore	79618		lppl1.2	/language/hyphenation/icehyph.tex			Icelandic hyphenation patterns.
+hyphen-indic	TLCore	78069						Indic hyphenation patterns.
+hyphen-indonesian	TLCore	78069						Indonesian hyphenation patterns.
+hyphen-interlingua	TLCore	78069						Interlingua hyphenation patterns.
+hyphen-irish	TLCore	78069						Irish hyphenation patterns.
+hyphen-italian	TLCore	78069	4.8g	lgpl	/language/hyphenation/ithyph.tex			Italian hyphenation patterns.
+hyphen-kazakh	TLCore	78069						Kazakh hyphenation patterns.
+hyphen-kurmanji	TLCore	78069						Kurmanji hyphenation patterns.
+hyphen-latin	TLCore	79618	3.1	lppl1	/language/hyphenation/lahyph.tex			Latin hyphenation patterns.
+hyphen-latvian	TLCore	78069						Latvian hyphenation patterns.
+hyphen-lithuanian	TLCore	78069						Lithuanian hyphenation patterns.
+hyphen-macedonian	TLCore	78069						Macedonian hyphenation patterns.
+hyphen-mongolian	TLCore	78069						Mongolian hyphenation patterns in Cyrillic script.
+hyphen-norwegian	TLCore	78069						Norwegian Bokmal and Nynorsk hyphenation patterns.
+hyphen-occitan	TLCore	78069						Occitan hyphenation patterns.
+hyphen-piedmontese	TLCore	78069						Piedmontese hyphenation patterns.
+hyphen-polish	TLCore	78069	3.0b	knuth	/language/polish/plhyph.tex			Polish hyphenation patterns.
+hyphen-portuguese	TLCore	78069						Portuguese hyphenation patterns.
+hyphen-romanian	TLCore	78069						Romanian hyphenation patterns.
+hyphen-romansh	TLCore	78069						Romansh hyphenation patterns.
+hyphen-russian	TLCore	78069						Russian hyphenation patterns.
+hyphen-sanskrit	TLCore	78069						Sanskrit hyphenation patterns.
+hyphen-serbian	TLCore	78069	1.0a	gpl	/language/hyphenation/srhyphc.tex			Serbian hyphenation patterns.
+hyphen-slovak	TLCore	78069						Slovak hyphenation patterns.
+hyphen-slovenian	TLCore	78069						Slovenian hyphenation patterns.
+hyphen-spanish	TLCore	78069	5.0	mit	/language/spanish/hyphen-spanish	https://github.com/jbezos/tex-hyphen-spanish	http://cervantex.es/	Spanish hyphenation patterns.
+hyphen-swedish	TLCore	78069						Swedish hyphenation patterns.
+hyphen-thai	TLCore	78069						Thai hyphenation patterns.
+hyphen-turkish	TLCore	78069		other-free	/language/hyphenation/tkhyph.tex			Turkish hyphenation patterns.
+hyphen-turkmen	TLCore	78069						Turkmen hyphenation patterns.
+hyphen-ukrainian	TLCore	78069						Ukrainian hyphenation patterns.
+hyphen-uppersorbian	TLCore	78069						Upper Sorbian hyphenation patterns.
+hyphen-vietnamese	TLCore	74032						Vietnamese hyphenation patterns.
+hyphen-welsh	TLCore	78069						Welsh hyphenation patterns.
+hyphenex	Package	57387		other-free	/info/digests/tugboat/hyphenex			US English hyphenation exceptions file
+ifoddpage	Package	77682	1.2	lppl1.3	/macros/latex/contrib/ifoddpage	https://github.com/MartinScharrer/ifoddpage.git	https://github.com/MartinScharrer/ifoddpage	Determine if the current page is odd or even
+ifplatform	Package	77682	0.4a	lppl1.3c	/macros/latex/contrib/ifplatform	https://github.com/wspr/will2e		Conditionals to test which platform is being used
+iftex	Package	77682	1.0g	lppl1.3c	/macros/generic/iftex	https://github.com/latex3/iftex		Am I running under pdfTeX, XeTeX or LuaTeX?
+index	Package	77682	4.04	lppl1.3	/macros/latex/contrib/index			Extended index for LaTeX including multiple indexes
+infwarerr	Package	79461	1.5	lppl1.3	/macros/latex/contrib/infwarerr	https://github.com/LaTeX-Package-Repositories/infwarerr		Complete set of information/warning/error message macros
+intcalc	Package	79461	1.3	lppl1.3	/macros/latex/contrib/intcalc	https://github.com/LaTeX-Package-Repositories/intcalc		Expandable arithmetic operations with integers
+knuth-lib	Package	57963		knuth	/systems/knuth/dist/lib			Core TeX and Metafont sources from Knuth
+knuth-local	Package	57963		pd	/systems/knuth/local			Knuth's local information
+kpathsea	TLCore	79498		lgpl2.1		https://tug.org/svn/texlive/trunk/Build/source/texk/kpathsea/	https://tug.org/kpathsea	Path searching library for TeX-related files
+kpathsea.x86_64-linux	TLCore	77900						x86_64-linux files of kpathsea
+kvdefinekeys	Package	79461	1.6	lppl1.3c	/macros/latex/contrib/kvdefinekeys	https://github.com/LaTeX-Package-Repositories/kvdefinekeys		Define keys for use in the kvsetkeys package
+kvoptions	Package	79461	3.15	lppl1.3	/macros/latex/contrib/kvoptions	https://github.com/LaTeX-Package-Repositories/kvoptions		Key value format for package options
+kvsetkeys	Package	79461	1.19	lppl1.3	/macros/latex/contrib/kvsetkeys	https://github.com/LaTeX-Package-Repositories/kvsetkeys		Key value parser with default handler support
+l3kernel	Package	80334		lppl1.3c	/macros/latex/required/l3kernel	https://github.com/latex3/latex3	https://www.latex-project.org	LaTeX3 programming conventions
+l3packages	Package	76637		lppl1.3c	/macros/latex/contrib/l3packages		https://www.latex-project.org	High-level LaTeX3 concepts
+latex	Package	79618		lppl1.3c			https://www.latex-project.org/	A TeX macro package that defines LaTeX
+latex-bin	TLCore	80015						LaTeX executables and man pages
+latex-bin.x86_64-linux	TLCore	54018						x86_64-linux files of latex-bin
+latex-fonts	Package	79618		lppl1.2	/fonts/latex			A collection of fonts used in LaTeX distributions
+latexconfig	Package	68923						configuration files for LaTeX-related formats
+letltxmacro	Package	79461	1.6	lppl1.3	/macros/latex/contrib/letltxmacro	https://github.com/LaTeX-Package-Repositories/letltxmacro		Let assignment for LaTeX macros
+lm	Package	77682	2.005	gfl	/fonts/lm		https://www.gust.org.pl/projects/e-foundry/latin-modern	Latin modern fonts in outline formats
+ltxcmds	Package	79461	1.26	lppl1.3c	/macros/generic/ltxcmds	https://github.com/LaTeX-Package-Repositories/ltxcmds		Some LaTeX kernel commands for general use
+lua-alt-getopt	Package	78415	0.7.0	mit	/support/lualibs/lua-alt-getopt	https://github.com/cheusov/lua-alt-getopt		Process application arguments the same way as getopt_long
+lua-uni-algos	Package	76195	0.5	lppl1.3	/macros/luatex/generic/lua-uni-algos	https://github.com/latex3/lua-uni-algos		Unicode algorithms for LuaTeX
+luahbtex	TLCore	77830						LuaTeX with HarfBuzz library for glyph shaping
+luahbtex.x86_64-linux	TLCore	78022						x86_64-linux files of luahbtex
+luakeyval	Package	79472	0.2	0bsd	/macros/luatex/generic/luakeyval	https://github.com/Udi-Fogiel/luakeyval		A minimal key/value system for LuaTeX based on token.scan_key_cs
+lualatex-math	Package	77682	1.12	lppl1.3c	/macros/luatex/latex/lualatex-math	https://github.com/phst/lualatex-math		Fixes for mathematics-related LuaLaTeX issues
+lualibs	Package	78415	2.76	gpl2	/macros/luatex/generic/lualibs	https://github.com/latex3/lualibs		Additional Lua functions for LuaTeX macro programmers
+luaotfload	Package	74324	3.29	gpl2	/macros/luatex/generic/luaotfload	https://github.com/latex3/luaotfload		OpenType 'loader' for Plain TeX and LaTeX
+luaotfload.x86_64-linux	Package	34647						x86_64-linux files of luaotfload
+luatex	TLCore	78218		gpl2+		https://tug.org/svn/texlive/trunk/Build/source/texk/web2c/luatexdir	https://luatex.org	The LuaTeX engine
+luatex.x86_64-linux	TLCore	78022						x86_64-linux files of luatex
+luatex85	Package	77682	1.4	lppl1.3	/macros/generic/luatex85			pdfTeX aliases for LuaTeX
+luatexbase	Package	77682	1.3	lppl1.3	/macros/luatex/generic/luatexbase			Basic resource management for LuaTeX code
+makeindex	Package	75712		other-free	/indexing/makeindexk			Makeindex development sources
+makeindex.x86_64-linux	Package	77900						x86_64-linux files of makeindex
+mdwtools	Package	15878	1.05.4	gpl	/macros/latex/contrib/mdwtools			Miscellaneous tools by Mark Wooding
+metafont	Package	77830	2.71828182	knuth	/systems/knuth/dist/mf	https://tug.org/svn/texlive/trunk/Build/source/texk/web2c/		A system for specifying fonts
+metafont.x86_64-linux	Package	77900						x86_64-linux files of metafont
+mflogo	Package	79618	2.0	lppl1	/macros/latex/contrib/mflogo			LaTeX support for Metafont logo fonts
+mfware	TLCore	77830		pd	/systems/knuth/dist/mfware	https://tug.org/svn/texlive/trunk/Build/source/texk/web2c/		Supporting tools for Metafont: gftodvi, gftopk, gftype, mft
+mfware.x86_64-linux	TLCore	77900						x86_64-linux files of mfware
+modes	Package	77365	4.4	pd	/fonts/modes			A collection of Metafont mode_def's
+norasi-c90	Package	60831						TeX support (from CJK) for the norasi font
+pdfescape	Package	79461	1.15	lppl1.3	/macros/latex/contrib/pdfescape	https://github.com/LaTeX-Package-Repositories/pdfescape		Implements pdfTeX's escape features using TeX or e-TeX
+pdftex	TLCore	79618		gpl	/systems/doc/pdftex	https://tug.org/svn/pdftex/branches/stable	https://www.pdftex.org	A TeX extension for direct creation of PDF
+pdftex.x86_64-linux	TLCore	78082						x86_64-linux files of pdftex
+pdftexcmds	Package	79461	0.33	lppl1.3c	/macros/generic/pdftexcmds	https://github.com/LaTeX-Package-Repositories/pdftexcmds		LuaTeX support for pdfTeX utility functions
+plain	Package	75712	3.1415926535	knuth	/macros/plain/base			The Plain TeX format
+refcount	Package	79461	3.6	lppl1.3	/macros/latex/contrib/refcount	https://github.com/LaTeX-Package-Repositories/refcount		Counter operations with label references
+rerunfilecheck	Package	79461	1.11	lppl1.3c	/macros/latex/contrib/rerunfilecheck	https://github.com/LaTeX-Package-Repositories/rerunfilecheck		Checksum based rerun checks on auxiliary files
+ruhyphen	Package	79618	1.6	lppl1.2	/language/hyphenation/ruhyphen			Russian hyphenation
+scheme-minimal	Scheme	54191						minimal scheme (plain only)
+soul	Package	79461	3.2	lppl1.3	/macros/generic/soul	https://github.com/LaTeX-Package-Repositories/soul		Hyphenation for letterspacing, underlining, and more
+stringenc	Package	79461	1.12	lppl1.3	/macros/latex/contrib/stringenc	https://github.com/LaTeX-Package-Repositories/stringenc		Converting a string between different encodings
+sttools	Package	77682	3.5	lppl1.3	/macros/latex/contrib/sttools			Various macros
+tex	TLCore	77830	3.141592653	knuth	/systems/knuth/dist/tex	https://tug.org/svn/texlive/trunk/Build/source/texk/web2c/		A sophisticated typesetting engine
+tex-ini-files	Package	78524		pd	/macros/generic/tex-ini-files	https://github.com/latex3/tex-ini-files		Model TeX format creation files
+tex.x86_64-linux	TLCore	77900						x86_64-linux files of tex
+texlive-common	TLCore	80691						TeX Live documentation (common elements)
+texlive-en	TLCore	79177						TeX Live manual (English)
+texlive-msg-translations	TLCore	80618						translations of the TeX Live installer and TeX Live Manager
+texlive-scripts	TLCore	80789						TeX Live infrastructure programs
+texlive-scripts-extra	TLCore	78162						TeX Live scripts
+texlive-scripts-extra.x86_64-linux	TLCore	71749						x86_64-linux files of texlive-scripts-extra
+texlive-scripts.x86_64-linux	TLCore	64356						x86_64-linux files of texlive-scripts
+texlive.infra	TLCore	80721						basic TeX Live infrastructure
+texlive.infra.x86_64-linux	TLCore	70811						x86_64-linux files of texlive.infra
+tipa	Package	79618	1.3	lppl1.2	/fonts/tipa/tipa			Fonts and macros for IPA phonetics characters
+tlshell	TLCore	78053						GUI frontend (tcl/tk-based) for tlmgr
+tlshell.x86_64-linux	TLCore	45015						x86_64-linux files of tlshell
+tools	Package	79234		lppl1.3c	/macros/latex/required/tools			The LaTeX standard tools bundle
+uhc	Package	16791		lppl	/fonts/korean/HLaTeX			Fonts for the Korean language
+ukrhyph	Package	79618		lppl1	/language/hyphenation/ukrhyph			Hyphenation Patterns for Ukrainian
+ulem	Package	78931		other-free	/macros/latex/contrib/ulem			Package for underlining
+unibidi-lua	Package	80322	1.1	gpl2	/macros/luatex/generic/unibidi-lua	https://codeberg.org/polyglossia/unibidi-lua		Unicode bidi algorithm implementation for various LuaTeX formats
+unicode-data	Package	80380	1.21	lppl1.3c other-free	/macros/generic/unicode-data	https://github.com/latex3/unicode-data		Unicode data and loaders for TeX
+uniquecounter	Package	79461	1.4	lppl1.3	/macros/latex/contrib/uniquecounter	https://github.com/LaTeX-Package-Repositories/uniquecounter		Provides unlimited unique counter
+url	Package	77682	3.4	lppl	/macros/latex/contrib/url			Verbatim with URL-sensitive line breaks
+varwidth	Package	79618	0.92	lppl1.3	/macros/latex/contrib/varwidth			A variable-width minipage
+wadalab	Package	42428		other-free	/fonts/wadalab			Wadalab (Japanese) font packages
+xcolor	Package	77682	3.02	lppl1.3c	/macros/latex/contrib/xcolor		https://github.com/latex3/xcolor	Driver-independent color extensions for LaTeX and pdfLaTeX
+xdvi	TLCore	79618		other-free		https://xdvi.sourceforge.net/		A DVI previewer for the X Window System
+xdvi.x86_64-linux	TLCore	77900						x86_64-linux files of xdvi
+xkeyval	Package	77682	2.10	lppl1.3	/macros/latex/contrib/xkeyval	https://github.com/LaTeX-Package-Repositories/xkeyval		Extension of the keyval package
+xunicode	Package	77682	0.981	lppl1.3	/macros/xetex/latex/xunicode			Generate Unicode characters from accented glyphs
+zapfding	Package	77161		gpl	/fonts/urw/base35			URW 'Base 35' font pack for LaTeX

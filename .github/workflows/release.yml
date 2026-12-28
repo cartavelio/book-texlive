@@ -1,0 +1,92 @@
+name: Build and Release Book TeX Live
+
+on:
+  push:
+    branches: [main]
+    tags: ["20*"]
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: Release version tag (defaults to 2026.10.25)
+        required: false
+        default: "2026.10.25"
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+
+      - name: Determine archive version
+        id: meta
+        run: |
+          if [[ "${GITHUB_REF_TYPE}" == "tag" ]]; then
+            echo "version=${GITHUB_REF_NAME}" >> "$GITHUB_OUTPUT"
+          elif [[ -n "${{ inputs.version }}" ]]; then
+            echo "version=${{ inputs.version }}" >> "$GITHUB_OUTPUT"
+          else
+            echo "version=2026.10.25" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Build and verify reproducible archive (run 1)
+        run: ./build.sh --out dist-run1 --version "${{ steps.meta.outputs.version }}" --verify
+
+      - name: Verify second independent build is byte-identical (run 2)
+        run: |
+          ./build.sh --out dist-run2 --version "${{ steps.meta.outputs.version }}" --verify --skip-pull
+          cmp -s "dist-run1/book-texlive-${{ steps.meta.outputs.version }}-linux-x86_64.tar.gz" \
+                 "dist-run2/book-texlive-${{ steps.meta.outputs.version }}-linux-x86_64.tar.gz"
+
+      - name: Upload built release assets
+        if: startsWith(github.ref, 'refs/tags/')
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: book-texlive-release-assets
+          path: |
+            dist-run1/book-texlive-${{ steps.meta.outputs.version }}-linux-x86_64.tar.gz
+            dist-run1/SHA256SUMS
+            dist-run1/SOURCES.md
+            dist-run1/LICENSES.tsv
+            dist-run1/MANIFEST.txt
+            dist-run1/packages.txt
+            dist-run1/LICENSE.TL
+            dist-run1/LICENSE.CTAN
+          if-no-files-found: error
+
+  release:
+    if: startsWith(github.ref, 'refs/tags/')
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Download verified release assets
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
+        with:
+          name: book-texlive-release-assets
+          path: dist
+
+      - name: Verify checksums before publishing release
+        working-directory: dist
+        run: sha256sum --check --strict SHA256SUMS
+
+      - name: Publish immutable GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "${GITHUB_REF_NAME}" \
+            --title "Book TeX Live ${GITHUB_REF_NAME}" \
+            --notes "Reproducible pruned TeX Live 2026 (x86_64-linux) runtime archive built from pinned upstream digest \`texlive/texlive@sha256:540d736c78e2803cdd7b6a196bd21339c30185948db55e04e75a415959102ca8\`. See \`SOURCES.md\`, \`MANIFEST.txt\`, \`LICENSES.tsv\`, and \`SHA256SUMS\`." \
+            "dist/book-texlive-${GITHUB_REF_NAME}-linux-x86_64.tar.gz" \
+            dist/SHA256SUMS \
+            dist/SOURCES.md \
+            dist/LICENSES.tsv \
+            dist/MANIFEST.txt \
+            dist/packages.txt \
+            dist/LICENSE.TL \
+            dist/LICENSE.CTAN
