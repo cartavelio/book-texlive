@@ -21,9 +21,9 @@ This archive repackages an unmodified subset of `/usr/local/texlive/2026` (`x86_
 
 ## Package selection and database records
 
-- **Root manifest:** `packages.txt` (147 root packages)
-- **Retained packages:** `MANIFEST.txt` (273 packages = transitive dependency closure of `packages.txt` for `x86_64-linux`, verified against `tlmgr info --only-installed --data name`)
-- **TLPDB records inside archive:** 275 `name` entries (`MANIFEST.txt`'s 273 packages plus TeX Live's 2 installation metadata records `00texlive.config` and `00texlive.installation`)
+- **Root manifest:** `packages.txt` (167 root packages)
+- **Retained packages:** `MANIFEST.txt` (274 packages = transitive dependency closure of `packages.txt` for `x86_64-linux`, verified against `tlmgr info --only-installed --data name`)
+- **TLPDB records inside archive:** 276 `name` entries (`MANIFEST.txt`'s 274 packages plus TeX Live's 2 installation metadata records `00texlive.config` and `00texlive.installation`)
 - **Preserved prebuilt format:** `2026/texmf-var/web2c/luahbtex/lualatex.fmt` (retained byte-identical to the pinned upstream image: SHA-256 `950849e3f9c1aaa6bbe5bf266f70ed9725cf8f6f77b0826de03900420951e968`)
 
 ## Licence metadata notes

@@ -171,6 +171,7 @@ hyphen-welsh
 grfext
 ifoddpage
 varwidth
+xfrac
 
 # LuaTeX Unicode bidirectional text support
 luakeyval

@@ -8,7 +8,7 @@ set -euo pipefail
 
 UPSTREAM_IMAGE="docker.io/texlive/texlive@sha256:540d736c78e2803cdd7b6a196bd21339c30185948db55e04e75a415959102ca8"
 ARCHIVE_MTIME="UTC 2026-10-25 08:52:47"
-DEFAULT_VERSION="2026.10.25"
+DEFAULT_VERSION="2026.10.25-1"
 
 script_dir=$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd -P)
 out_dir="$script_dir/dist"
@@ -183,8 +183,9 @@ cat > /tmp/smoke/test.tex <<'TEX'
 \documentclass{article}
 \usepackage{fontspec}
 \usepackage{unibidi-lua}
+\usepackage{xfrac}
 \begin{document}
-Smoke test.
+Smoke test. \sfrac{1}{2}
 \directlua{
   local kv = require("luakeyval")
   local ub = require("unibidi-lua")

@@ -8,9 +8,9 @@ on:
   workflow_dispatch:
     inputs:
       version:
-        description: Release version tag (defaults to 2026.10.25)
+        description: Release version tag (defaults to 2026.10.25-1)
         required: false
-        default: "2026.10.25"
+        default: "2026.10.25-1"
 
 permissions:
   contents: read
@@ -30,7 +30,7 @@ jobs:
           elif [[ -n "${{ inputs.version }}" ]]; then
             echo "version=${{ inputs.version }}" >> "$GITHUB_OUTPUT"
           else
-            echo "version=2026.10.25" >> "$GITHUB_OUTPUT"
+            echo "version=2026.10.25-1" >> "$GITHUB_OUTPUT"
           fi
 
       - name: Build and verify reproducible archive (run 1)

@@ -269,6 +269,7 @@ wadalab	Package	42428		other-free	/fonts/wadalab			Wadalab (Japanese) font packa
 xcolor	Package	77682	3.02	lppl1.3c	/macros/latex/contrib/xcolor		https://github.com/latex3/xcolor	Driver-independent color extensions for LaTeX and pdfLaTeX
 xdvi	TLCore	79618		other-free		https://xdvi.sourceforge.net/		A DVI previewer for the X Window System
 xdvi.x86_64-linux	TLCore	77900						x86_64-linux files of xdvi
+xfrac	Package	77682		lppl1.3c	/macros/latex/contrib/xfrac	https://github.com/latex3/xfrac		Split-level fractions
 xkeyval	Package	77682	2.10	lppl1.3	/macros/latex/contrib/xkeyval	https://github.com/LaTeX-Package-Repositories/xkeyval		Extension of the keyval package
 xunicode	Package	77682	0.981	lppl1.3	/macros/xetex/latex/xunicode			Generate Unicode characters from accented glyphs
 zapfding	Package	77161		gpl	/fonts/urw/base35			URW 'Base 35' font pack for LaTeX
